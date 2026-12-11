@@ -8,8 +8,7 @@ inherit flag-o-matic toolchain-funcs
 COMMIT=42a2a7a2b2ceb0b1554af1e99a8cdaae189404bb
 DESCRIPTION="FFmpeg built specifically for codec support in Chromium-based browsers"
 HOMEPAGE="https://ffmpeg.org/"
-#SRC_URI="https://deps.gentoo.zip/media-video/${P}.tar.xz"
-SRC_URI="https://github.com/dguglielmi/chromium-overlay/releases/download/${P}/${P}.tar.xz"
+SRC_URI="https://github.com/fvalenduc/chromium-overlay/releases/download/${P}/${P}.tar.xz"
 
 LICENSE="
 	!gpl? ( LGPL-2.1 )
